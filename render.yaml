@@ -1,0 +1,13 @@
+services:
+  - type: worker
+    name: meesho-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python msh.py
+    envVars:
+      - key: BOT_TOKEN
+        value: 8684835985:AAFH7sihUG_8eKXevqwEghVrjrAk_FNzONs
+      - key: ADMIN_IDS
+        value: "8693300983"
+      - key: DB_PATH
+        value: /tmp/meesho_data.db
